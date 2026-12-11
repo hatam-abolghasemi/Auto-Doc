@@ -36,7 +36,7 @@ jobs:
           ansible-playbook main.yaml --tags sheets
 
       - name: Keep the sample workbook
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: auto-doc-example
           path: |
